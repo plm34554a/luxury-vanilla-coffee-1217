@@ -7,25 +7,23 @@ Pure standard library; deterministic.
 import os
 import stat
 
-ENTRY = """Velvet Espresso — Luxury Vanilla Coffee Room Scent
+ENTRY = """Velvet Espresso — Vanilla Coffee Room Scent
+Hotel-lobby simmer pot: dark coffee opens, vanilla rounds it, spice warms, orange lifts the finish. Scents a room 2-3 hours.
 
-A hotel-lobby simmer pot: dark coffee, real vanilla, warm spice, citrus. Scents a room 2-3 hours.
-
-You need (small saucepan):
+Small saucepan:
 - 750 ml water
-- 3 tbsp coarse dark-roast coffee (or 40 g beans, lightly crushed)
-- 1 vanilla pod, split/scraped (or 2 tsp extract, added last)
-- 1 cinnamon stick; 3 cardamom pods, cracked
+- 3 tbsp dark-roast coffee
+- 1 vanilla pod, split & scraped (or 2 tsp extract, last)
+- 1 cinnamon stick; 3 cracked cardamom pods
 - 2 strips orange peel, pith trimmed
-- 1 tsp cocoa; 1 tsp brown sugar; pinch of salt
+- 1 tsp cocoa; 1 tsp brown sugar; pinch salt
 
 Method:
-1. Add all but extract. Just boil, then lowest simmer — lazy steam wisps, never rolling: boiling turns coffee bitter and drives off vanilla.
-2. Simmer uncovered 20 min: coffee first, then vanilla/spice. Top up with hot water below halfway.
-3. Evening version: stir extract in off heat, rest 5 min, return to gentlest warmth.
+1. Add all but extract. Just boil, then lowest simmer — lazy steam, never rolling: boiling turns coffee bitter, drives off vanilla.
+2. Simmer uncovered 20 min; top up with hot water if low.
+3. Extract: stir in off heat, rest 5 min, rewarm gently.
 
-Reuse: strain, chill up to 3 days, re-simmer with fresh peel; compost solids after third use.
-Safety: never leave unattended; keep from children/pets; ventilate if heavy.
+Room scent only, never on skin. Never leave unattended. Strain, chill 3 days, re-simmer with fresh peel.
 """
 
 
